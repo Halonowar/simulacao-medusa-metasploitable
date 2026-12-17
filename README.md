@@ -16,7 +16,7 @@ Demonstrar, em ambiente controlado, como ataques de força bruta exploram creden
 - **Máquina Alvo:** Metasploitable Linux 2.0.0 (`Metasploitable 2` — IP: `192.168.56.101`)
 - **Ferramentas:** Nmap, Medusa
 
-[Configuração de Rede das VMs](prints/rede.jpg)
+![Configuração de Rede das VMs](prints/rede.jpg)
 
 ---
 
